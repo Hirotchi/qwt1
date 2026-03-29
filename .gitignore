@@ -1,0 +1,284 @@
+```gitignore
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+.MF
+tags
+ID
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage*
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Java/Gradle
+target/
+.gradle/
+build/
+
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+
+# C/C++
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.out
+*.bin
+*.dat
+*.pdb
+
+# Ruby
+*.gem
+*.rbc
+.bundle
+.config
+vendor/bundle
+.ruby-version
+.rbenv-vars
+*.lock
+*.sqlite3
+*.db
+*.db-journal
+tmp/
+.rake_tasks
+~*
+**/*.un~
+Capfile.backup
+.pkgr
+.rvmrc
+*.pbxuser
+!default.pbxuser
+*.perspective
+*.perspective.vcproj
+*.workspace
+*.xcworkspace
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.sass-cache
+connect.lock
+.nodemon
+node-repl-history
+*.tgz
+
+# Bower
+bower_components/
+
+# Grunt
+.grunt
+
+# Gulp
+.gulp
+gulp-build
+
+# Jspm
+jspm_packages/
+
+# Webpack
+webpack-stats.json
+.webpack
+
+# Browser-sync
+.browser-sync
+bs-config.json
+bs-scripts.js
+
+# ESLint cache
+.eslintcache
+
+# Karma
+/karma.conf.js
+
+# Sass
+.sass-cache/
+.sass-cache/*
+*.css.map
+
+# CSS
+*.css.map
+
+# TypeScript
+*.tsbuildinfo
+*.js.map
+*.jsx.map
+*.ts.map
+*.tsx.map
+
+# React Native
+.rn_metadata
+
+# Ionic
+ionic.config.json
+.io-config.json
+
+# Cordova
+config.xml
+hooks/
+platforms/
+plugins/
+
+# PhoneGap
+phonegap.state
+
+# Android Studio
+*.iml
+*.ipr
+*.iws
+.idea
+.gradle
+local.properties
+.settings/
+.loadpath
+.recommenders
+out/
+gen/
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+.classpath
+.project
+.pydevproject
+.c9/
+*.launch
+.cobertura.xml
+.pytest_cache/
+.coverage*
+htmlcov/
+.coverage
+.nyc_output
+istanbul/
+.lcov-report/
+coverage-final.json
+.nyc_output/
+*.lcov
+*.info
+*.raw
+*.json
+*.xml
+*.html
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+```

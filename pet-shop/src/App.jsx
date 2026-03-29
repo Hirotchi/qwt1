@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ShoppingCart, Search, Menu, X, Heart, Star, PawPrint, Truck, Shield, Phone, Mail, MapPin, Facebook, Twitter, Instagram, ChevronRight } from 'lucide-react'
+import { ShoppingCart, Search, Menu, X, Heart, Star, PawPrint, Truck, Shield, Phone, Mail, MapPin, Share, ChevronRight } from 'lucide-react'
 
 // بيانات المنتجات
 const products = [
@@ -461,9 +461,9 @@ function App() {
                 وجهتك الأولى لكل مستلزمات الحيوانات الأليفة. جودة عالية وأسعار منافسة.
               </p>
               <div className="flex gap-4">
-                <a href="#" className="hover:text-primary-500 transition-colors"><Facebook className="w-5 h-5" /></a>
-                <a href="#" className="hover:text-primary-500 transition-colors"><Twitter className="w-5 h-5" /></a>
-                <a href="#" className="hover:text-primary-500 transition-colors"><Instagram className="w-5 h-5" /></a>
+                <a href="#" className="hover:text-primary-500 transition-colors"><Share className="w-5 h-5" /></a>
+                <a href="#" className="hover:text-primary-500 transition-colors"><Share className="w-5 h-5" /></a>
+                <a href="#" className="hover:text-primary-500 transition-colors"><Share className="w-5 h-5" /></a>
               </div>
             </div>
 
